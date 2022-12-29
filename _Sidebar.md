@@ -8,5 +8,5 @@
 
 # 🌀 Agile Process
 Scrum
-[2022.12.23](https://github.com/knu19/web_project/wiki/2022.12.23)
-[2022.12.28](https://github.com/knu19/web_project/wiki/2022.12.28)
+* [2022.12.23](https://github.com/knu19/web_project/wiki/2022.12.23)
+* [2022.12.28](https://github.com/knu19/web_project/wiki/2022.12.28)
